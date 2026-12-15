@@ -1,0 +1,17 @@
+Serial: T-02
+
+Title: Manage Book Catalog
+
+User Story:
+
+As an Admin,
+I want to add, update and remove books and other resources
+in the catalog,
+so that the library collection stays accurate and up to date.
+
+Acceptance Criteria:
+
+1. New book information can be added successfully.
+2. Existing book information can be updated.
+3. Book records can be removed.
+4. Catalog record is saved and searchable right after the update.
