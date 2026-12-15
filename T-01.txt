@@ -1,0 +1,17 @@
+Serial: T-01
+
+Title: Admin User Account Management
+
+User Story:
+
+As an Admin,
+I want to create, edit and deactivate user accounts
+for librarians, students, teachers and staff,
+so that I can control who has access to the library system.
+
+Acceptance Criteria:
+
+1. Account is created, updated or deactivated successfully.
+2. Changes are reflected immediately in the user list.
+3. Permission changes are saved.
+4. Unauthorized users cannot access restricted pages.
